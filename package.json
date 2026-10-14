@@ -1,0 +1,16 @@
+{
+  "name": "rikugi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "第一級陸上無線技術士（一陸技）合格アプリ — 4科目・ドリル・類似問題・模擬試験・過去問分析",
+  "scripts": {
+    "build": "node build/build.js",
+    "check": "node build/check.js"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
