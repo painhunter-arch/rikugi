@@ -4445,7 +4445,7 @@ const DRILL = Object.fromEntries(Object.entries(DRILL_RAW).map(([k, v]) => [
   v.filter((q) => !/^（準備中/.test(q.q || "")).concat(
     (typeof EXTRA_EXAMS !== "undefined" ? EXTRA_EXAMS : []).filter((e) => e.sid === k).map((e) => ({
       id: e.id, set: 99, area: e.area || "追加", q: `【${e.year}-${e.period} ${e.no}】` + e.q,
-      ch: e.ch, a: e.a, exp: e.exp, src: SRC_SELF, calc: e.calc,
+      ch: e.ch, a: e.a, exp: e.exp, src: SRC_SELF, calc: e.calc, no: e.no, year: e.year, period: e.period,
     }))
   ),
 ]));
