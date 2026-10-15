@@ -78,7 +78,7 @@ const EXAM_SPEC = {
 };
 
 /* B問題形式（ア〜オの5設問）かどうか */
-const isB = (q) => /［\s*[アイウエオ]\s*］/.test(q.q || "");
+const isB = (q) => /^B-/.test(q.no || "") || /［\s*[アイウエオ]\s*］/.test(q.q || "");
 
 /* 科目ごとに A/B に仕分け */
 function splitAB(sid) {
