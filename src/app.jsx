@@ -175,7 +175,7 @@ export default function App() {
         {!loaded && <div style={{ color: C.ink2 }}>読み込み中…</div>}
         {loaded && view.name === "home" && <Home go={setView} progress={progress} />}
         {loaded && view.name === "modePick" && <ModePick subj={subj} go={setView} progress={progress} />}
-        {loaded && view.name === "kakomon" && <Kakomon subj={subj} go={setView} />}
+        {loaded && view.name === "kakomon" && <Kakomon subj={subj} go={setView} progress={progress} />}
         {loaded && view.name === "horei" && <Horei go={setView} />}
         {loaded && view.name === "setPick" && <SetPick subj={subj} go={setView} progress={progress} />}
         {loaded && view.name === "quiz" && <Quiz subj={subj} setNo={view.set} go={setView} progress={progress} save={save} />}
@@ -205,7 +205,7 @@ function Home({ go, progress }) {
         {SUBJECTS.map((sb) => {
           const done = Array.from({ length: setsOf(sb.id) }).filter((_, k) => progress[`${sb.id}:${k + 1}`]).length;
           const nd = (DRILL[sb.id] || []).length;
-          const nk = (KAKOMON[sb.id] || []).length;
+          const nk = kakomonGroups(sb.id).reduce((a, g) => a + g.items.length, 0);
           const np = (PATTERNS[sb.id] || []).length;
           return (
             <Btn key={sb.id} tone="solid" full onClick={() => go({ name: "modePick", subject: sb.id })}>
@@ -265,7 +265,7 @@ function ModePick({ subj, go, progress }) {
   const sb = subj || SUBJECTS[0];
   const done = Array.from({ length: setsOf(sb.id) }).filter((_, k) => progress[`${sb.id}:${k + 1}`]).length;
   const nd = (DRILL[sb.id] || []).length;
-  const nk = (KAKOMON[sb.id] || []).length;
+  const nk = kakomonGroups(sb.id).reduce((a, g) => a + g.items.length, 0);
   const pats = PATTERNS[sb.id] || [];
   const isHoki = sb.id === "hoki";
   const dueN = dueList(progress, sb.id).length;
@@ -833,68 +833,124 @@ function ExamRun({ subj, no, go, progress, save }) {
   );
 }
 
-function Kakomon({ subj, go }) {
-  const items = KAKOMON[subj.id] || [];
-  const [open, setOpen] = useState(null);
+
+/* 出典コード（FK807 等）→ 令和8年7月期 のような表示名。
+   F + 科目(K/A/B/Y) + 年(1桁:令和) + 期(01/02=1月期 第1/第2回, 07/08=7月期 第1/第2回) */
+function examLabel(code) {
+  const m = /^F[KABY](\d)(\d{2})$/.exec(code || "");
+  if (!m) return null;
+  const y = parseInt(m[1], 10), p = m[2];
+  const mon = (p === "01" || p === "02") ? "1月期" : "7月期";
+  const sess = (p === "02" || p === "08") ? "（第2回）" : "";
+  return { label: `令和${y}年${mon}${sess}`, year: 2018 + y, period: p, sort: y * 100 + parseInt(p, 10) };
+}
+/* ドリル問題の q 先頭【FB401 A-1】や、追加過去問の year/period/no から回次情報を取る */
+function examMeta(q) {
+  if (q.year && q.period) {
+    const y = parseInt(q.year.slice(1), 10);
+    const mon = (q.period === "01" || q.period === "02") ? "1月期" : q.period === "07" || q.period === "08" ? "7月期" : q.period + "月期";
+    return { label: `令和${y}年${mon}`, year: 2018 + y, period: q.period, sort: y * 100 + parseInt(q.period, 10), no: q.no || "" };
+  }
+  const m = /^【(F[KABY]\d{3})\s+([AB]-\d+)/.exec(q.q || "");
+  if (!m) return null;
+  const e = examLabel(m[1]);
+  return e ? { ...e, no: m[2] } : null;
+}
+/* 科目ごとに回次でグループ化した過去問一覧（手書きの KAKOMON ＋ ドリル由来） */
+function kakomonGroups(sid) {
+  const g = {};
+  (DRILL[sid] || []).forEach((q) => {
+    const m = examMeta(q); if (!m) return;
+    (g[m.label] = g[m.label] || { label: m.label, sort: m.sort, items: [] }).items.push({ q, no: m.no });
+  });
+  Object.values(g).forEach((x) => x.items.sort((a, b) => {
+    const ka = a.no[0] + a.no.slice(2).padStart(2, "0"), kb = b.no[0] + b.no.slice(2).padStart(2, "0");
+    return ka < kb ? -1 : 1;
+  }));
+  return Object.values(g).sort((a, b) => b.sort - a.sort);
+}
+
+function Kakomon({ subj, go, progress }) {
+  const groups = useMemo(() => kakomonGroups(subj.id), [subj.id]);
+  const [openG, setOpenG] = useState(groups.length ? groups[0].label : null);
+  const [openQ, setOpenQ] = useState(null);
+  const total = groups.reduce((a, g) => a + g.items.length, 0);
+  const hand = (KAKOMON[subj.id] || []).length;
   return (
     <div>
       <Eyebrow>過去問 解説 — {subj.short}</Eyebrow>
       <h2 style={{ fontFamily: F.disp, fontSize: 20, margin: "0 0 4px" }}>{subj.name}</h2>
-      <div style={{ fontSize: 12.5, color: C.ink2, marginBottom: 14 }}>{subj.format}</div>
-
-      <Card style={{ marginBottom: 14 }}>
+      <div style={{ fontSize: 12.5, color: C.ink2, marginBottom: 12 }}>
+        {groups.length} 回次 ／ {total} 問。回次を開くと設問ごとの問題・正答・解説が読めます。
+      </div>
+      <Card style={{ marginBottom: 12 }}>
         <Eyebrow>年度別 試験問題・解答（公式PDF）</Eyebrow>
-        <div style={{ fontSize: 12.5, color: C.ink2, lineHeight: 1.8, marginBottom: 10 }}>
-          図を含む原本はこちらで開いてください。公式サイトの掲載は直近1年分です。
-        </div>
         <div style={{ display: "grid", gap: 6 }}>
           {YEARS.map((y) => (
             <a key={y.label} href={y.url} target="_blank" rel="noreferrer"
-              style={{ display: "block", textDecoration: "none", border: `1px solid ${C.line}`, borderRadius: 8, padding: "9px 11px", background: "#fff" }}>
-              <div style={{ fontSize: 14, color: C.ink }}>{y.label}　<span style={{ color: C.amber, fontFamily: F.mono, fontSize: 11 }}>問題／解答 →</span></div>
-              <div style={{ fontSize: 11, color: C.ink2, marginTop: 2 }}>{y.note}</div>
+              style={{ display: "block", textDecoration: "none", border: `1px solid ${C.line}`, borderRadius: 8, padding: "8px 11px", background: "#fff" }}>
+              <div style={{ fontSize: 13.5, color: C.ink }}>{y.label}　<span style={{ color: C.amber, fontFamily: F.mono, fontSize: 11 }}>問題／解答 →</span></div>
             </a>
           ))}
         </div>
         <Src>公益財団法人日本無線協会「試験問題と解答」{NICHIMU}</Src>
       </Card>
-
-      <Eyebrow>設問別 解説</Eyebrow>
+      <Eyebrow>回次別 設問解説</Eyebrow>
       <div style={{ display: "grid", gap: 8 }}>
-        {items.map((it) => (
-          <Card key={it.id} style={{ padding: 0, overflow: "hidden" }}>
-            <button onClick={() => setOpen(open === it.id ? null : it.id)}
-              style={{ width: "100%", textAlign: "left", background: "none", border: "none", padding: 14, cursor: "pointer", fontFamily: F.body }}>
-              <div style={{ display: "flex", gap: 10, alignItems: "baseline" }}>
-                <span style={{ fontFamily: F.mono, fontSize: 11, color: C.amber, whiteSpace: "nowrap" }}>{it.no}</span>
-                <div style={{ flex: 1 }}>
-                  <div style={{ fontSize: 15, color: C.ink }}>{it.title}</div>
-                  <div style={{ fontSize: 11.5, color: C.ink2, marginTop: 2 }}>{it.exam} ／ {it.area}</div>
+        {groups.map((g) => {
+          const isOpen = openG === g.label;
+          const seen = g.items.filter(({ q }) => seenOf(progress, q.id).n > 0).length;
+          return (
+            <Card key={g.label} style={{ padding: 0, overflow: "hidden" }}>
+              <button onClick={() => { setOpenG(isOpen ? null : g.label); setOpenQ(null); }}
+                style={{ width: "100%", textAlign: "left", padding: "11px 13px", background: isOpen ? "#F6F3EC" : C.card, border: "none", borderBottom: isOpen ? `1px solid ${C.line}` : "none" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
+                  <span style={{ fontFamily: F.disp, fontSize: 16 }}>{g.label}</span>
+                  <span style={{ fontFamily: F.mono, fontSize: 11, color: C.ink2 }}>{g.items.length} 問 ／ 着手 {seen}</span>
                 </div>
-                <div style={{ display: "grid", gap: 4, justifyItems: "end" }}>
-                  {it.freq && <FreqBadge level={it.freq} small />}
-                  {it.ans && (
-                    <span style={{ fontFamily: F.mono, fontSize: 11, color: "#fff", background: C.teal, borderRadius: 4, padding: "2px 7px", whiteSpace: "nowrap" }}>
-                      正答 {it.ans}
-                    </span>
-                  )}
+              </button>
+              {isOpen && (
+                <div style={{ padding: "6px 10px 10px" }}>
+                  {g.items.map(({ q, no }) => {
+                    const qo = openQ === q.id;
+                    const sn = seenOf(progress, q.id);
+                    const pending = /順次追記/.test(q.exp || "");
+                    return (
+                      <div key={q.id} style={{ borderTop: `1px solid ${C.line}`, padding: "7px 0" }}>
+                        <button onClick={() => setOpenQ(qo ? null : q.id)}
+                          style={{ width: "100%", textAlign: "left", background: "none", border: "none", padding: 0, display: "flex", gap: 8, alignItems: "baseline" }}>
+                          <span style={{ fontFamily: F.mono, fontSize: 11.5, color: C.amber, width: 40 }}>{no}</span>
+                          <span style={{ flex: 1, fontSize: 13, lineHeight: 1.6, color: C.ink }}>
+                            {(q.q || "").replace(/^【[^】]*】\s*/, "").slice(0, 46)}…
+                          </span>
+                          <span style={{ fontFamily: F.mono, fontSize: 10.5, color: sn.n ? (sn.ok / sn.n >= 0.6 ? C.ok : C.ng) : C.ink2, whiteSpace: "nowrap" }}>
+                            {sn.n ? `${sn.n}回` : pending ? "解説準備中" : q.area}
+                          </span>
+                        </button>
+                        {qo && (
+                          <div style={{ marginTop: 8 }}>
+                            <div style={{ fontSize: 13.5, lineHeight: 1.9, whiteSpace: "pre-wrap" }}>{q.q}</div>
+                            {FIGS[q.id] && <div>{FIGS[q.id]}</div>}
+                            <div style={{ display: "grid", gap: 4, margin: "8px 0" }}>
+                              {q.ch.map((c, ci) => (
+                                <div key={ci} style={{ fontSize: 12.5, padding: "5px 8px", borderRadius: 5, background: ci === q.a ? "#E8F2FB" : "transparent", border: `1px solid ${ci === q.a ? C.ok : "transparent"}` }}>
+                                  {ci + 1}　{c}
+                                </div>
+                              ))}
+                            </div>
+                            <div style={{ fontSize: 12.5, lineHeight: 1.95, whiteSpace: "pre-wrap", color: C.ink2, borderTop: `1px solid ${C.line}`, paddingTop: 8 }}>{q.exp}</div>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
                 </div>
-              </div>
-            </button>
-            {open === it.id && (
-              <div style={{ padding: "0 14px 14px" }}>
-                {it.fig && KFIGS[it.fig]}
-                <div style={{ background: "#F6F3EC", borderLeft: `3px solid ${C.amber}`, padding: "10px 12px", borderRadius: 4, fontSize: 13.5, lineHeight: 1.8 }}>
-                  <strong style={{ fontFamily: F.mono, fontSize: 11, color: C.amber, display: "block", marginBottom: 4 }}>要点</strong>
-                  {it.point}
-                </div>
-                <div style={{ fontSize: 13.5, lineHeight: 1.95, marginTop: 12, whiteSpace: "pre-wrap" }}>{it.exp}</div>
-                <Src>{it.src}</Src>
-              </div>
-            )}
-          </Card>
-        ))}
+              )}
+            </Card>
+          );
+        })}
       </div>
+      <Btn full style={{ marginTop: 12 }} onClick={() => go({ name: "modePick", subject: subj.id })}>← {subj.short} メニューへ</Btn>
     </div>
   );
 }
