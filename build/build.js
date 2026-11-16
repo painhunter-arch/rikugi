@@ -49,6 +49,10 @@ async set(k,v){localStorage.setItem(k,typeof v==="string"?v:JSON.stringify(v));r
 async delete(k){localStorage.removeItem(k);return{key:k,deleted:true};},
 async list(p=""){const keys=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith(p))keys.push(k);}return{keys,prefix:p};}};`;
 
+// React / ReactDOM を UMD でインライン化（CDN 不要・オフライン動作）
+const umd = (pkg, file) => fs.readFileSync(path.join(__dirname, "..", "node_modules", pkg, "umd", file), "utf8").replace(/<\/script/gi, "<\\/script");
+const reactUmd = umd("react", "react.production.min.js");
+const reactDomUmd = umd("react-dom", "react-dom.production.min.js");
 const html = `<!doctype html>
 <html lang="ja">
 <head>
@@ -68,8 +72,12 @@ button{font-family:inherit;-webkit-appearance:none;appearance:none;cursor:pointe
 img{max-width:100%;height:auto}
 #boot{padding:48px 20px;text-align:center;color:#3B5B80;font-size:14px;line-height:2}
 </style>
-<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script>
+${reactUmd}
+</script>
+<script>
+${reactDomUmd}
+</script>
 </head>
 <body>
 <div id="root"><div id="boot">読み込み中…</div></div>
