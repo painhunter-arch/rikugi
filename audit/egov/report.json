@@ -1,0 +1,80 @@
+[
+  {
+    "law_id": "325AC0000000131",
+    "name": "電波法",
+    "source": "https://laws.e-gov.go.jp/api/1/lawdata/325AC0000000131",
+    "checked_at": "2026-12-02T08:14:42.538536+00:00",
+    "verification_status": "pending_human_review",
+    "status": "fetched",
+    "article_count": 326,
+    "sha256": "bf88594de238b6fd322818d8859afebe6a1a0f840c65aee89106789a049ed657",
+    "changed_articles": null,
+    "effective_date": null,
+    "note": "API response only; effective revision and exam answers require manual verification."
+  },
+  {
+    "law_id": "413CO0000000245",
+    "name": "電波法施行令",
+    "source": "https://laws.e-gov.go.jp/api/1/lawdata/413CO0000000245",
+    "checked_at": "2026-12-02T08:14:44.526404+00:00",
+    "verification_status": "pending_human_review",
+    "status": "fetched",
+    "article_count": 14,
+    "sha256": "f33eef53f0e7bc6e706b81d292d6d1f81a969fe223dd9ba6e3d8e00e66fc6cbd",
+    "changed_articles": null,
+    "effective_date": null,
+    "note": "API response only; effective revision and exam answers require manual verification."
+  },
+  {
+    "law_id": "325M50080000014",
+    "name": "電波法施行規則",
+    "source": "https://laws.e-gov.go.jp/api/1/lawdata/325M50080000014",
+    "checked_at": "2026-12-02T08:14:45.961509+00:00",
+    "verification_status": "pending_human_review",
+    "status": "fetched",
+    "article_count": 256,
+    "sha256": "5a94506bac7230aa02710ef4ec1a96c341893823289eac7d56ca7ea35d455163",
+    "changed_articles": null,
+    "effective_date": null,
+    "note": "API response only; effective revision and exam answers require manual verification."
+  },
+  {
+    "law_id": "325M50080000018",
+    "name": "無線設備規則",
+    "source": "https://laws.e-gov.go.jp/api/1/lawdata/325M50080000018",
+    "checked_at": "2026-12-02T08:14:49.596314+00:00",
+    "verification_status": "pending_human_review",
+    "status": "fetched",
+    "article_count": 281,
+    "sha256": "dccf53ae7a661aaec4c114d099db54ce613579497b6f1739148e64f6942a0de5",
+    "changed_articles": null,
+    "effective_date": null,
+    "note": "API response only; effective revision and exam answers require manual verification."
+  },
+  {
+    "law_id": "325M50080000017",
+    "name": "無線局運用規則",
+    "source": "https://laws.e-gov.go.jp/api/1/lawdata/325M50080000017",
+    "checked_at": "2026-12-02T08:14:52.678144+00:00",
+    "verification_status": "pending_human_review",
+    "status": "fetched",
+    "article_count": 241,
+    "sha256": "fc24db8ca39978ae5b8786528c93ab4c0dabe981663fe4b13283ea289d02135e",
+    "changed_articles": null,
+    "effective_date": null,
+    "note": "API response only; effective revision and exam answers require manual verification."
+  },
+  {
+    "law_id": "402M50001000018",
+    "name": "無線従事者規則",
+    "source": "https://laws.e-gov.go.jp/api/1/lawdata/402M50001000018",
+    "checked_at": "2026-12-02T08:14:55.536367+00:00",
+    "verification_status": "pending_human_review",
+    "status": "fetched",
+    "article_count": 107,
+    "sha256": "d253b497cd7d58a22859383cdc211f063e81065b3ac1f64e180c768fbfbcfdcb",
+    "changed_articles": null,
+    "effective_date": null,
+    "note": "API response only; effective revision and exam answers require manual verification."
+  }
+]
