@@ -1,0 +1,986 @@
+{
+  "note": "Candidate references extracted from question and explanation; not verified and not exhaustive.",
+  "questions": [
+    {
+      "id": "D-hoki-401",
+      "refs": [
+        "電波法施行規則第4条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-101",
+      "refs": [
+        "電波法第1条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-102",
+      "refs": [
+        "電波法第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-103",
+      "refs": [
+        "電波法第4条",
+        "電波法第4条の3",
+        "電波法第27条の21"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-104",
+      "refs": [
+        "電波法第13条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-105",
+      "refs": [
+        "電波法第17条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-106",
+      "refs": [
+        "電波法施行規則第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-107",
+      "refs": [
+        "電波法施行規則第4条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-108",
+      "refs": [
+        "電波法施行規則第4条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-109",
+      "refs": [
+        "電波法第52条",
+        "電波法第1条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-110",
+      "refs": [
+        "電波法第52条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-201",
+      "refs": [
+        "電波法第4条",
+        "電波法第27条の21"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-202",
+      "refs": [
+        "電波法施行規則第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-203",
+      "refs": [
+        "電波法第28条",
+        "無線設備規則第5条",
+        "無線設備規則第14条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-204",
+      "refs": [
+        "電波法施行規則第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-205",
+      "refs": [
+        "電波法施行規則第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-206",
+      "refs": [
+        "無線設備規則第7条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-207",
+      "refs": [
+        "電波法施行規則第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-208",
+      "refs": [
+        "電波法第39条",
+        "電波法施行規則第34条の3",
+        "電波法第40条",
+        "電波法第79条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-209",
+      "refs": [
+        "電波法第39条",
+        "電波法第40条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-210",
+      "refs": [],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-301",
+      "refs": [
+        "電波法第52条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-302",
+      "refs": [
+        "電波法第52条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-303",
+      "refs": [
+        "電波法第56条",
+        "電波法施行規則第50条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-304",
+      "refs": [
+        "電波法第59条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-305",
+      "refs": [
+        "無線局運用規則第39条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-306",
+      "refs": [
+        "無線局運用規則第129条",
+        "電波法第74条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-307",
+      "refs": [
+        "電波法第70条の7",
+        "電波法第39条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-308",
+      "refs": [
+        "電波法施行規則第40条",
+        "無線局運用規則第4条",
+        "電波法第31条",
+        "電波法施行規則第11条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-309",
+      "refs": [
+        "電波法第71条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-310",
+      "refs": [
+        "電波法第72条",
+        "電波法第28条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-402",
+      "refs": [
+        "電波法施行規則第4条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-403",
+      "refs": [
+        "無線設備規則第15条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-404",
+      "refs": [
+        "無線設備規則第22条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-405",
+      "refs": [
+        "電波法施行規則第26条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-406",
+      "refs": [
+        "電波法第37条",
+        "電波法第31条",
+        "電波法第34条",
+        "電波法第102条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-407",
+      "refs": [
+        "電波法施行規則第2条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-408",
+      "refs": [
+        "電波法施行規則第32条の4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-409",
+      "refs": [
+        "電波法施行規則第32条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-410",
+      "refs": [
+        "電波法第102条の18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-501",
+      "refs": [
+        "電波法第70条の7",
+        "電波法第5条",
+        "電波法第1条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-502",
+      "refs": [
+        "無線局運用規則第138条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-503",
+      "refs": [
+        "電波法第76条",
+        "電波法第27条の5",
+        "電波法第27条の8",
+        "電波法第27条の9"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-504",
+      "refs": [
+        "電波法第76条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-505",
+      "refs": [
+        "電波法第82条",
+        "電波法第4条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-506",
+      "refs": [
+        "電波法第100条",
+        "電波法施行規則第45条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-507",
+      "refs": [
+        "電波法第102条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-508",
+      "refs": [
+        "電波法第102条の11"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-509",
+      "refs": [
+        "電波法第39条",
+        "電波法施行規則第34条の5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-510",
+      "refs": [
+        "無線従事者規則第50条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-601",
+      "refs": [
+        "電波法第7条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-602",
+      "refs": [
+        "電波法第8条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-603",
+      "refs": [
+        "電波法第10条",
+        "電波法第8条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-604",
+      "refs": [],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-605",
+      "refs": [
+        "電波法第21条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-606",
+      "refs": [
+        "電波法第22条",
+        "電波法施行規則第42条の4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-607",
+      "refs": [
+        "電波法第17条",
+        "電波法第7条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-608",
+      "refs": [
+        "電波法第76条の2",
+        "電波法第27条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-609",
+      "refs": [
+        "電波法第25条",
+        "電波法第27条の12"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-610",
+      "refs": [
+        "電波法第26条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-701",
+      "refs": [
+        "電波法第56条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-702",
+      "refs": [
+        "無線局運用規則第10条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-703",
+      "refs": [
+        "電波法第60条",
+        "電波法施行規則第38条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-704",
+      "refs": [
+        "電波法第73条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-705",
+      "refs": [
+        "電波法第80条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-706",
+      "refs": [
+        "無線局運用規則第40条",
+        "無線局運用規則第20条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-707",
+      "refs": [
+        "無線局運用規則第19条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-708",
+      "refs": [
+        "無線局運用規則第55条",
+        "電波法第66条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-709",
+      "refs": [
+        "電波法第68条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-710",
+      "refs": [
+        "無線局運用規則第129条",
+        "電波法第74条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-801",
+      "refs": [
+        "電波法第41条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-802",
+      "refs": [
+        "電波法第79条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-803",
+      "refs": [
+        "電波法施行令第3条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-804",
+      "refs": [
+        "無線設備規則第9条の4",
+        "電波法第31条",
+        "電波法施行規則第11条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-805",
+      "refs": [
+        "電波法施行規則第21条の4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-806",
+      "refs": [
+        "無線設備規則第18条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-807",
+      "refs": [
+        "電波法第81条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-808",
+      "refs": [
+        "電波法第102条の18",
+        "電波法第103条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-809",
+      "refs": [
+        "電波法第99条の11",
+        "電波法第94条",
+        "電波法第76条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-810",
+      "refs": [
+        "電波法施行規則第4条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-901",
+      "refs": [
+        "電波法施行令第3条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-902",
+      "refs": [
+        "電波法施行規則第38条",
+        "無線従事者規則第47条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-903",
+      "refs": [
+        "無線局運用規則第139条",
+        "無線局運用規則第14条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-904",
+      "refs": [
+        "電波法第76条の2",
+        "電波法第27条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-905",
+      "refs": [
+        "電波法第25条",
+        "電波法第27条の12"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-906",
+      "refs": [
+        "電波法第56条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-907",
+      "refs": [
+        "電波法第72条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-908",
+      "refs": [
+        "電波法第80条",
+        "電波法第74条",
+        "電波法第39条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-909",
+      "refs": [
+        "無線局運用規則第10条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-910",
+      "refs": [
+        "電波法第14条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1001",
+      "refs": [
+        "電波法第24条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1002",
+      "refs": [
+        "電波法施行規則第4条の4",
+        "無線設備規則第3条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1003",
+      "refs": [
+        "電波法施行規則第4条の4",
+        "無線設備規則第3条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1004",
+      "refs": [
+        "電波法第31条",
+        "電波法施行規則第11条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1005",
+      "refs": [
+        "電波法施行規則第21条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1006",
+      "refs": [
+        "無線設備規則第14条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1007",
+      "refs": [
+        "無線設備規則第14条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1008",
+      "refs": [
+        "無線設備規則第18条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1009",
+      "refs": [
+        "無線設備規則第20条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1010",
+      "refs": [
+        "無線設備規則第16条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1101",
+      "refs": [
+        "電波法第5条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1102",
+      "refs": [
+        "電波法第5条",
+        "電波法第75条",
+        "電波法第76条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1103",
+      "refs": [
+        "電波法第6条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1104",
+      "refs": [
+        "電波法第8条",
+        "電波法第7条",
+        "電波法第10条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1105",
+      "refs": [
+        "電波法第8条",
+        "電波法第7条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1106",
+      "refs": [
+        "電波法第11条",
+        "電波法第8条",
+        "電波法第10条",
+        "電波法第7条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1107",
+      "refs": [
+        "電波法第10条",
+        "電波法第8条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1108",
+      "refs": [
+        "電波法第16条",
+        "電波法第17条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1109",
+      "refs": [
+        "電波法第13条",
+        "電波法施行規則第7条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1110",
+      "refs": [],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1201",
+      "refs": [
+        "電波法施行規則第32条の4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1202",
+      "refs": [
+        "電波法第31条",
+        "無線局運用規則第4条",
+        "電波法施行規則第11条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1203",
+      "refs": [
+        "電波法第102条の18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1204",
+      "refs": [
+        "電波法第29条",
+        "無線設備規則第24条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1205",
+      "refs": [
+        "電波法施行規則第23条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1206",
+      "refs": [
+        "無線設備規則第14条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1207",
+      "refs": [
+        "電波法第31条",
+        "電波法施行規則第11条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1208",
+      "refs": [
+        "電波法第38条の2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1209",
+      "refs": [
+        "無線設備規則第15条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1210",
+      "refs": [
+        "電波法第33条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1301",
+      "refs": [
+        "電波法第39条",
+        "電波法施行規則第34条の5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1302",
+      "refs": [
+        "電波法第39条",
+        "電波法施行規則第34条の5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1303",
+      "refs": [
+        "電波法第41条",
+        "電波法第79条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1304",
+      "refs": [
+        "電波法第79条",
+        "電波法第42条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1305",
+      "refs": [
+        "電波法施行令第3条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1306",
+      "refs": [
+        "電波法施行規則第34条の7",
+        "電波法第39条"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1307",
+      "refs": [
+        "電波法第39条",
+        "電波法施行規則第33条",
+        "電波法第4条",
+        "電波法第27条の21"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1308",
+      "refs": [
+        "電波法第51条",
+        "電波法施行規則第34条の6",
+        "電波法施行規則第34条の3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1309",
+      "refs": [
+        "電波法施行規則第34条の5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "D-hoki-1310",
+      "refs": [
+        "電波法施行規則第38条",
+        "無線従事者規則第50条"
+      ],
+      "status": "pending"
+    }
+  ]
+}
