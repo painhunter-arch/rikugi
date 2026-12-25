@@ -3,11 +3,11 @@
     "law_id": "325M50080000014",
     "name": "電波法施行規則",
     "source": "https://laws.e-gov.go.jp/api/1/lawdata/325M50080000014",
-    "checked_at": "2026-12-18T03:15:37.968731+00:00",
+    "checked_at": "2026-12-25T03:54:14.338758+00:00",
     "verification_status": "pending_human_review",
     "status": "fetched",
     "article_count": 256,
-    "sha256": "5a94506bac7230aa02710ef4ec1a96c341893823289eac7d56ca7ea35d455163",
+    "sha256": "619755df6c3d7da8c9566474f19e6acfc47af566ed246cdfbe93e36985c88b3d",
     "changed_articles": [],
     "effective_date": null,
     "note": "API response only; effective revision and exam answers require manual verification."
